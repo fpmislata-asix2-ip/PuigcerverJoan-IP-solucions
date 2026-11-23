@@ -7,7 +7,7 @@ if __name__ == "__main__":
         group = parts[0]
         users = parts[3]
 
-        if users != "":
+        if users:
             users_list = users.split(",")
 
             for u in users_list:
