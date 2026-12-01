@@ -10,6 +10,7 @@ class Person:
         return f"Person(name={name},age={age})"
 
 
+
 if __name__ == "__main__":
     name = input("Introdueix el nom: ")
     age = int(input("Introdueix l'edat: "))
